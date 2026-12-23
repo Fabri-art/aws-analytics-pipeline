@@ -115,8 +115,10 @@ docker run --rm -v "${PWD}:/scan:ro" devsecops-repo-scanner /scan --tools bandit
 | Herramienta | Estado | Resultado |
 | --- | --- | --- |
 | `bandit` | `ok` | 1 hallazgo `LOW` (`B311` en `scripts/generar_ventas_ferreteria.py:44`: uso de `random.Random(SEED)`, esperado y benigno para datos sintéticos deterministas no criptográficos). |
+| `semgrep` | `ok` | 0 hallazgos (`--config p/default` con `--metrics=off`). |
 | `trivy` | `ok` | 0 hallazgos de vulnerabilidades ni misconfiguraciones. |
-| `semgrep` | `error` | Falló con código `2` porque la imagen actual del escáner define `SEMGREP_SEND_METRICS=off` junto a `--config auto` (*Cannot create auto config when metrics are off*). Por diseño *fail-closed* del escáner, el comando devolvió código de salida `2`. |
+
+- **Código de salida:** `0` (los tres motores en estado `ok` y sin hallazgos `HIGH` ni `CRITICAL`).
 
 ## Evidencias en `docs/screenshots/`
 
