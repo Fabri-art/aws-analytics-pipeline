@@ -1,0 +1,40 @@
+{
+  "Comment": "Orquesta la conversion de ventas de ferreteria a Parquet",
+  "StartAt": "EjecutarGlue",
+  "States": {
+    "EjecutarGlue": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::glue:startJobRun.sync",
+      "Parameters": {
+        "JobName": "FABRI-VENTAS-ETL-FERRETERIA",
+        "Arguments": {
+          "--BUCKET": "datalake-ferreteria-fabl-2026"
+        }
+      },
+      "Retry": [
+        {
+          "ErrorEquals": ["Glue.ConcurrentRunsExceededException", "States.TaskFailed"],
+          "IntervalSeconds": 10,
+          "MaxAttempts": 2,
+          "BackoffRate": 2
+        }
+      ],
+      "Catch": [
+        {
+          "ErrorEquals": ["States.ALL"],
+          "ResultPath": "$.error",
+          "Next": "Fallo"
+        }
+      ],
+      "Next": "Exito"
+    },
+    "Exito": {
+      "Type": "Succeed"
+    },
+    "Fallo": {
+      "Type": "Fail",
+      "Error": "GlueJobFailed",
+      "Cause": "El trabajo Glue no finalizo correctamente"
+    }
+  }
+}

@@ -1,0 +1,101 @@
+id_venta,fecha,producto,categoria,cantidad,precio_unitario,total_venta
+1,2025-12-06,Cemento gris 50 kg,Materiales,4,10.41,41.64
+2,2026-05-10,Varilla de fierro 12 mm,Materiales,6,12.69,76.14
+3,2026-03-02,Ladrillo hueco,Materiales,4,0.81,3.24
+4,2025-11-13,Arena fina 25 kg,Materiales,6,4.00,24.00
+5,2026-04-25,Grava 25 kg,Materiales,5,3.87,19.35
+6,2026-07-02,Pintura latex blanca 1 gal,Pinturas,2,21.77,43.54
+7,2026-10-06,Pintura esmalte azul 1 gal,Pinturas,2,26.63,53.26
+8,2026-08-02,Rodillo para pintura,Pinturas,1,6.56,6.56
+9,2026-10-12,Brocha 3 pulgadas,Pinturas,2,4.29,8.58
+10,2026-02-07,Taladro percutor 650 W,Herramientas,2,95.98,191.96
+11,2026-08-09,Amoladora 4 pulgadas,Herramientas,1,72.54,72.54
+12,2026-09-11,Martillo de una,Herramientas,1,14.82,14.82
+13,2026-01-17,Juego de destornilladores,Herramientas,2,17.48,34.96
+14,2026-05-12,Tubo PVC 1/2 pulgada,Plomeria,3,5.54,16.62
+15,2026-01-31,Codo PVC 1/2 pulgada,Plomeria,2,1.18,2.36
+16,2026-08-26,Llave de paso 1/2 pulgada,Plomeria,4,11.40,45.60
+17,2026-02-02,Clavos 2 pulgadas 1 kg,Fijaciones,3,4.85,14.55
+18,2025-11-21,Tornillos 1 pulgada caja,Fijaciones,3,7.08,21.24
+19,2026-10-31,Silicona selladora,Adhesivos,4,9.38,37.52
+20,2025-12-14,Pegamento para PVC,Adhesivos,3,6.66,19.98
+21,2026-08-20,Cable electrico 10 m,Electricidad,1,20.89,20.89
+22,2026-07-08,Tomacorriente doble,Electricidad,3,6.98,20.94
+23,2026-02-11,Cable electrico 10 m,Electricidad,4,17.99,71.96
+24,2026-07-11,Martillo de una,Herramientas,1,15.94,15.94
+25,2026-04-07,Arena fina 25 kg,Materiales,4,4.10,16.40
+26,2025-12-18,Varilla de fierro 12 mm,Materiales,6,11.90,71.40
+27,2026-10-25,Codo PVC 1/2 pulgada,Plomeria,4,1.26,5.04
+28,2025-12-09,Varilla de fierro 12 mm,Materiales,4,11.78,47.12
+29,2026-05-14,Tornillos 1 pulgada caja,Fijaciones,4,7.95,31.80
+30,2026-04-17,Varilla de fierro 12 mm,Materiales,5,12.43,62.15
+31,2026-07-09,Rodillo para pintura,Pinturas,4,6.48,25.92
+32,2026-07-06,Pintura esmalte azul 1 gal,Pinturas,3,26.90,80.70
+33,2026-04-13,Pintura latex blanca 1 gal,Pinturas,1,21.23,21.23
+34,2026-09-04,Pegamento para PVC,Adhesivos,1,5.85,5.85
+35,2026-10-01,Codo PVC 1/2 pulgada,Plomeria,1,1.14,1.14
+36,2026-10-14,Martillo de una,Herramientas,1,13.80,13.80
+37,2026-05-13,Cemento gris 50 kg,Materiales,2,9.03,18.06
+38,2025-12-13,Ladrillo hueco,Materiales,1,0.70,0.70
+39,2026-04-29,Llave de paso 1/2 pulgada,Plomeria,2,10.96,21.92
+40,2026-07-15,Clavos 2 pulgadas 1 kg,Fijaciones,1,5.07,5.07
+41,2026-01-13,Pegamento para PVC,Adhesivos,4,6.51,26.04
+42,2026-03-25,Cemento gris 50 kg,Materiales,2,9.90,19.80
+43,2026-07-24,Llave de paso 1/2 pulgada,Plomeria,3,11.11,33.33
+44,2026-04-11,Cable electrico 10 m,Electricidad,3,19.10,57.30
+45,2026-04-25,Codo PVC 1/2 pulgada,Plomeria,4,1.20,4.80
+46,2026-03-30,Pintura latex blanca 1 gal,Pinturas,4,23.86,95.44
+47,2026-01-04,Pintura latex blanca 1 gal,Pinturas,4,24.02,96.08
+48,2025-12-28,Llave de paso 1/2 pulgada,Plomeria,4,11.26,45.04
+49,2026-04-29,Varilla de fierro 12 mm,Materiales,5,12.05,60.25
+50,2025-12-07,Juego de destornilladores,Herramientas,1,18.60,18.60
+51,2026-10-26,Arena fina 25 kg,Materiales,1,3.68,3.68
+52,2026-01-10,Juego de destornilladores,Herramientas,1,19.58,19.58
+53,2025-11-10,Tubo PVC 1/2 pulgada,Plomeria,2,5.41,10.82
+54,2026-01-28,Varilla de fierro 12 mm,Materiales,5,12.58,62.90
+55,2026-03-28,Tubo PVC 1/2 pulgada,Plomeria,1,5.78,5.78
+56,2026-10-21,Pintura latex blanca 1 gal,Pinturas,2,23.61,47.22
+57,2026-02-22,Taladro percutor 650 W,Herramientas,1,92.04,92.04
+58,2026-04-28,Martillo de una,Herramientas,1,15.15,15.15
+59,2026-05-31,Silicona selladora,Adhesivos,4,8.77,35.08
+60,2025-12-05,Clavos 2 pulgadas 1 kg,Fijaciones,3,5.21,15.63
+61,2026-02-26,Ladrillo hueco,Materiales,4,0.71,2.84
+62,2026-03-28,Varilla de fierro 12 mm,Materiales,2,11.69,23.38
+63,2026-08-03,Tubo PVC 1/2 pulgada,Plomeria,3,5.41,16.23
+64,2026-10-21,Amoladora 4 pulgadas,Herramientas,1,77.29,77.29
+65,2026-05-29,Llave de paso 1/2 pulgada,Plomeria,2,12.35,24.70
+66,2026-02-03,Arena fina 25 kg,Materiales,2,4.20,8.40
+67,2025-11-10,Varilla de fierro 12 mm,Materiales,4,12.25,49.00
+68,2026-09-02,Tubo PVC 1/2 pulgada,Plomeria,1,5.02,5.02
+69,2026-02-26,Pintura latex blanca 1 gal,Pinturas,1,23.95,23.95
+70,2026-03-22,Tubo PVC 1/2 pulgada,Plomeria,1,5.31,5.31
+71,2026-11-02,Pintura latex blanca 1 gal,Pinturas,4,22.71,90.84
+72,2025-12-20,Tomacorriente doble,Electricidad,2,7.34,14.68
+73,2026-06-25,Arena fina 25 kg,Materiales,1,4.00,4.00
+74,2026-02-25,Arena fina 25 kg,Materiales,4,3.64,14.56
+75,2026-02-22,Cable electrico 10 m,Electricidad,1,20.90,20.90
+76,2025-11-19,Amoladora 4 pulgadas,Herramientas,1,70.17,70.17
+77,2026-06-15,Cemento gris 50 kg,Materiales,1,9.62,9.62
+78,2025-12-03,Pintura latex blanca 1 gal,Pinturas,3,24.40,73.20
+79,2026-10-26,Cemento gris 50 kg,Materiales,2,10.21,20.42
+80,2026-01-30,Tubo PVC 1/2 pulgada,Plomeria,3,5.26,15.78
+81,2026-03-19,Arena fina 25 kg,Materiales,4,3.86,15.44
+82,2026-05-16,Tubo PVC 1/2 pulgada,Plomeria,3,5.06,15.18
+83,2025-12-27,Llave de paso 1/2 pulgada,Plomeria,4,11.72,46.88
+84,2026-10-03,Tomacorriente doble,Electricidad,3,6.55,19.65
+85,2026-09-14,Tornillos 1 pulgada caja,Fijaciones,4,7.23,28.92
+86,2025-12-18,Varilla de fierro 12 mm,Materiales,1,12.32,12.32
+87,2025-12-02,Ladrillo hueco,Materiales,4,0.76,3.04
+88,2026-04-25,Cemento gris 50 kg,Materiales,4,9.05,36.20
+89,2026-06-05,Clavos 2 pulgadas 1 kg,Fijaciones,4,5.27,21.08
+90,2026-05-26,Tubo PVC 1/2 pulgada,Plomeria,1,5.37,5.37
+91,2026-04-16,Pintura latex blanca 1 gal,Pinturas,1,21.73,21.73
+92,2026-10-04,Ladrillo hueco,Materiales,6,0.75,4.50
+93,2026-05-20,Pegamento para PVC,Adhesivos,2,6.58,13.16
+94,2026-04-29,Cemento gris 50 kg,Materiales,6,9.73,58.38
+95,2026-03-04,Varilla de fierro 12 mm,Materiales,6,12.11,72.66
+96,2026-04-18,Grava 25 kg,Materiales,1,4.22,4.22
+97,2026-10-08,Tubo PVC 1/2 pulgada,Plomeria,2,5.59,11.18
+98,2026-10-01,Tubo PVC 1/2 pulgada,Plomeria,2,5.45,10.90
+99,2026-01-28,Llave de paso 1/2 pulgada,Plomeria,3,11.10,33.30
+100,2026-09-16,Pintura latex blanca 1 gal,Pinturas,4,21.64,86.56
