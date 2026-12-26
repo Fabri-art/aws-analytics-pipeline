@@ -136,6 +136,12 @@ class TestAthenaQueries(unittest.TestCase):
         for statement in statements:
             self.assertIn("fabri_technology_db.ventas_procesadas", statement)
 
+        # Q2 & Q3 expose ventas and unidades matching README tables; Q4 formats YYYY-MM.
+        for idx in (1, 2):
+            self.assertIn("COUNT(*) AS ventas", statements[idx])
+            self.assertIn("SUM(cantidad) AS unidades", statements[idx])
+        self.assertIn("date_format(fecha, '%Y-%m')", statements[3])
+
 
 if __name__ == "__main__":
     unittest.main()
